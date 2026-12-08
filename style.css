@@ -182,7 +182,8 @@ section {
 }
 
 .paper-content {
-  flex: 1 1 60%;
+  flex: 1 1 0;
+  min-width: 0;
   padding-right: 1vw;
 }
 
@@ -194,8 +195,15 @@ section {
   text-align: justify;
 }
 
+.paper-image {
+  flex: none;
+  width: clamp(360px, 30vw, 500px);
+  max-width: 54%;
+  margin-left: clamp(12px, 1.25vw, 20px);
+}
+
 .paper-image img {
-  width: clamp(320px, 25vw, 420px);  /* min / preferred / max */
+  width: 100%;
   height: auto;
   object-fit: cover;
   border-radius: 0;
@@ -279,6 +287,16 @@ a:hover {
     width: min(100% - 32px, 640px);
     max-width: none;
   }
+
+  .paper-content {
+    flex-basis: 100%;
+  }
+
+  .paper-image {
+    width: 100%;
+    max-width: 500px;
+    margin-left: 0;
+  }
 }
 
 
@@ -293,9 +311,12 @@ a:hover {
     margin-left: 0;
   }
 
-  .paper-image img {
-    width: 100%;
-    height: auto;
+  .paper-content {
+    flex-basis: auto;
+  }
+
+  .paper-image {
+    max-width: 100%;
   }
 }
 
