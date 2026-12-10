@@ -31,7 +31,7 @@ p <- ggplot(d, aes(x = k, y = effect)) +
   theme_minimal() +
   theme(
     text = element_text(size = 18, family = "Lato"),
-    axis.title.x = element_text(size = 56, margin = margin(t = 10)),
+    axis.title.x = element_text(size = 56, margin = margin(t = 18)),
     axis.title.y = element_text(size = 56, margin = margin(r = 20)),
     axis.text = element_text(size = 52),
     axis.ticks = element_line(colour = NA),

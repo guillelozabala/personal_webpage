@@ -38,10 +38,10 @@ map <- ggplot(grid, aes(x_m, y_m, fill = change_km)) +
   theme(
     plot.background = element_blank(),
     plot.title.position = "plot",
-    plot.title = element_text(size = 41, hjust = 0.5, margin = margin(b = 12)),
+    plot.title = element_text(size = 52, hjust = 0.5, margin = margin(b = 22)),
     legend.title = element_text(size = 38, margin = margin(b = 14)),
     legend.text = element_text(size = 32, margin = margin(l = 8)),
-    legend.box.spacing = grid::unit(0.6, "cm"),
+    legend.box.spacing = grid::unit(1.05, "cm"),
     plot.margin = margin(16, 20, 16, 20)
   )
 
